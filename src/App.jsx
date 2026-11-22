@@ -1172,6 +1172,15 @@ export default function App() {
                   </div>
                   <p className="text-xs text-white/40 mt-5">Unofficial and experimental: not made or supported by Line 6. Installing modified firmware is at your own risk.</p>
                 </div>
+                <div className="bg-black/60 border border-white/10 rounded-xl p-6 flex flex-col">
+                  <p className="eyebrow">POD GO · HELIX · HX EFFECTS</p>
+                  <h3 className="text-3xl font-bold mb-3">MORF-X</h3>
+                  <p className="text-white/70 mb-5 flex-grow">Blend a block between five tones on an X-Y pad, live, over USB. Free, in your browser or as an app for Mac, Windows and Linux.</p>
+                  <div className="neon-actions" style={{ marginTop: 0 }}>
+                    <a className="neon-button primary" href="https://tavishrox.github.io/morf-x/" target="_blank" rel="noopener noreferrer">Get MORF-X <ExternalLink size={16} /></a>
+                    <a className="neon-button" href="https://tavishrox.github.io/morf-x/app/" target="_blank" rel="noopener noreferrer">Open in your browser <ExternalLink size={16} /></a>
+                  </div>
+                </div>
               </div>
             </section>
 
